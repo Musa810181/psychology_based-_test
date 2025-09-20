@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personality Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center fixed;
+      background-size: cover;
+    }
+    .container {
+      max-width: 850px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .question {
+      margin: 20px 0;
+    }
+    .options label {
+      display: block;
+      margin: 6px 0;
+      padding: 8px;
+      background: #f0f0f0;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .options label:hover {
+      background: #d9edf7;
+    }
+    button {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 18px;
+      text-align: center;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Personality Test</h1>
+    <form id="quizForm">
+
+      <!-- 15 Questions -->
+      <div class="question">
+        <p>1. You prefer to spend your free time:</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="introvert"> Reading a book</label>
+          <label><input type="radio" name="q1" value="extrovert"> Hanging out with friends</label>
+          <label><input type="radio" name="q1" value="emotional"> Talking about feelings</label>
+          <label><input type="radio" name="q1" value="analytical"> Learning something new</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2. How do you usually make decisions?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="analytical"> By logical thinking</label>
+          <label><input type="radio" name="q2" value="emotional"> By feelings</label>
+          <label><input type="radio" name="q2" value="introvert"> Quiet reflection alone</label>
+          <label><input type="radio" name="q2" value="extrovert"> Asking people around you</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3. When facing problems, you:</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="analytical"> Break it down logically</label>
+          <label><input type="radio" name="q3" value="emotional"> Focus on feelings</label>
+          <label><input type="radio" name="q3" value="introvert"> Think quietly on your own</label>
+          <label><input type="radio" name="q3" value="extrovert"> Talk it out with others</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4. You feel energized when:</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="extrovert"> Around people</label>
+          <label><input type="radio" name="q4" value="introvert"> Alone in peace</label>
+          <label><input type="radio" name="q4" value="emotional"> Listening to emotional music</label>
+          <label><input type="radio" name="q4" value="analytical"> Learning or solving puzzles</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5. At work or study, you are:</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="analytical"> Very organized and logical</label>
+          <label><input type="radio" name="q5" value="extrovert"> A team player</label>
+          <label><input type="radio" name="q5" value="emotional"> Supportive and caring</label>
+          <label><input type="radio" name="q5" value="introvert"> Independent and focused</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>6. You like to:</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="analytical"> Plan everything ahead</label>
+          <label><input type="radio" name="q6" value="extrovert"> Do things with friends</label>
+          <label><input type="radio" name="q6" value="introvert"> Stay home with hobbies</label>
+          <label><input type="radio" name="q6" value="emotional"> Go with your feelings</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>7. Your favorite activities usually are:</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="extrovert"> Sports or parties</label>
+          <label><input type="radio" name="q7" value="introvert"> Reading or writing</label>
+          <label><input type="radio" name="q7" value="analytical"> Solving puzzles/games</label>
+          <label><input type="radio" name="q7" value="emotional"> Art & music</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>8. How do you react to criticism?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="analytical"> Accept and improve</label>
+          <label><input type="radio" name="q8" value="emotional"> Feel hurt easily</label>
+          <label><input type="radio" name="q8" value="introvert"> Reflect silently</label>
+          <label><input type="radio" name="q8" value="extrovert"> Defend yourself</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>9. Your stress coping mechanism:</p>
+        <div class="options">
+          <label><input type="radio" name="q9" value="analytical"> Analyze and fix the problem</label>
+          <label><input type="radio" name="q9" value="emotional"> Share with loved ones</label>
+          <label><input type="radio" name="q9" value="introvert"> Stay alone and think</label>
+          <label><input type="radio" name="q9" value="extrovert"> Distract with fun activities</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>10. How do you like to learn?</p>
+        <div class="options">
+          <label><input type="radio" name="q10" value="analytical"> Through structured lessons</label>
+          <label><input type="radio" name="q10" value="introvert"> By self-study</label>
+          <label><input type="radio" name="q10" value="extrovert"> Group discussions</label>
+          <label><input type="radio" name="q10" value="emotional"> By experiences and feelings</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>11. You prefer working:</p>
+        <div class="options">
+          <label><input type="radio" name="q11" value="introvert"> Alone</label>
+          <label><input type="radio" name="q11" value="extrovert"> In a team</label>
+          <label><input type="radio" name="q11" value="analytical"> With clear goals</label>
+          <label><input type="radio" name="q11" value="emotional"> With supportive people</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>12. When meeting new people:</p>
+        <div class="options">
+          <label><input type="radio" name="q12" value="extrovert"> Start talking quickly</label>
+          <label><input type="radio" name="q12" value="introvert"> Feel shy or quiet</label>
+          <label><input type="radio" name="q12" value="emotional"> Connect emotionally</label>
+          <label><input type="radio" name="q12" value="analytical"> Observe and analyze</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>13. You value more:</p>
+        <div class="options">
+          <label><input type="radio" name="q13" value="analytical"> Knowledge</label>
+          <label><input type="radio" name="q13" value="emotional"> Relationships</label>
+          <label><input type="radio" name="q13" value="extrovert"> Social connections</label>
+          <label><input type="radio" name="q13" value="introvert"> Personal freedom</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>14. Your personality strength is:</p>
+        <div class="options">
+          <label><input type="radio" name="q14" value="analytical"> Logic and problem-solving</label>
+          <label><input type="radio" name="q14" value="emotional"> Kindness and empathy</label>
+          <label><input type="radio" name="q14" value="introvert"> Focus and patience</label>
+          <label><input type="radio" name="q14" value="extrovert"> Leadership and energy</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>15. You enjoy life most when:</p>
+        <div class="options">
+          <label><input type="radio" name="q15" value="introvert"> In peace and quiet</label>
+          <label><input type="radio" name="q15" value="extrovert"> With fun & adventure</label>
+          <label><input type="radio" name="q15" value="emotional"> With loved ones</label>
+          <label><input type="radio" name="q15" value="analytical"> Achieving goals</label>
+        </div>
+      </div>
+
+      <button type="button" onclick="calculateResult()">Submit</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function calculateResult() {
+      const answers = document.querySelectorAll('input[type=radio]:checked');
+      if (answers.length < 15) {
+        alert("Please answer all 15 questions!");
+        return;
+      }
+
+      let introvert = 0, extrovert = 0, emotional = 0, analytical = 0;
+
+      answers.forEach(ans => {
+        if (ans.value === "introvert") introvert++;
+        if (ans.value === "extrovert") extrovert++;
+        if (ans.value === "emotional") emotional++;
+        if (ans.value === "analytical") analytical++;
+      });
+
+      let maxScore = Math.max(introvert, extrovert, emotional, analytical);
+      let resultText = "";
+
+      if (maxScore === introvert) {
+        resultText = "🌙 You are an Introvert: You enjoy peace, reflection, and personal space.";
+      } else if (maxScore === extrovert) {
+        resultText = "☀️ You are an Extrovert: You gain energy from people and activities.";
+      } else if (maxScore === emotional) {
+        resultText = "💖 You are Emotional: You value relationships, empathy, and feelings.";
+      } else if (maxScore === analytical) {
+        resultText = "🧠 You are Analytical: You think logically, plan carefully, and solve problems.";
+      }
+
+      document.getElementById("result").innerText = resultText;
+    }
+  </script>
+</body>
+</html>
